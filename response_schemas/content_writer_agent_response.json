@@ -1,0 +1,64 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699965e6730bbd74d53e8ba2",
+  "description": "Generates high-quality marketing content (blog posts, social media posts, email campaigns, product descriptions) incorporating SEO recommendations, maintaining brand tone, and structuring content for maximum engagement",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "title": "string",
+    "content": "string",
+    "social_posts": [
+      {
+        "platform": "string",
+        "text": "string",
+        "hashtags": "string",
+        "character_count": "string"
+      }
+    ],
+    "email_variants": [
+      {
+        "subject_line": "string",
+        "preview_text": "string",
+        "body": "string"
+      }
+    ],
+    "meta_info": {
+      "word_count": "string",
+      "readability_score": "string",
+      "tone": "string",
+      "keywords_used": ["string"]
+    },
+    "call_to_action": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "content_type": "sample string",
+    "title": "sample string",
+    "content": "sample string",
+    "social_posts": [
+      {
+        "platform": "sample string",
+        "text": "sample string",
+        "hashtags": "sample string",
+        "character_count": "sample string"
+      }
+    ],
+    "email_variants": [
+      {
+        "subject_line": "sample string",
+        "preview_text": "sample string",
+        "body": "sample string"
+      }
+    ],
+    "meta_info": {
+      "word_count": "sample string",
+      "readability_score": "sample string",
+      "tone": "sample string",
+      "keywords_used": ["sample string"]
+    },
+    "call_to_action": "sample string",
+    "summary": "sample string"
+  }
+}

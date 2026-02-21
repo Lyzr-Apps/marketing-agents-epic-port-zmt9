@@ -1,0 +1,70 @@
+{
+  "workflow_name": "Marketing Command Center",
+  "description": "Multi-agent marketing system that coordinates SEO research, content writing, and graphics generation to produce comprehensive marketing campaign assets",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Campaign Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "marketing_coordinator",
+      "type": "Agent",
+      "label": "Marketing Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "69996600730bbd74d53e8ba8",
+      "agent_type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "seo_research_agent",
+      "type": "Agent",
+      "label": "SEO Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699965d072a2e3b0eaab985b",
+      "agent_type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "content_writer_agent",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699965e6730bbd74d53e8ba2",
+      "agent_type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "graphics_generator_agent",
+      "type": "Agent",
+      "label": "Graphics Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699966131b86f70befdb2481",
+      "agent_type": "independent",
+      "provider": "Google",
+      "model": "gemini-2.5-pro",
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Marketing Assets",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "marketing_coordinator" },
+    { "source": "marketing_coordinator", "target": "seo_research_agent" },
+    { "source": "marketing_coordinator", "target": "content_writer_agent" },
+    { "source": "marketing_coordinator", "target": "graphics_generator_agent" },
+    { "source": "seo_research_agent", "target": "output_node" },
+    { "source": "content_writer_agent", "target": "output_node" },
+    { "source": "graphics_generator_agent", "target": "output_node" }
+  ]
+}

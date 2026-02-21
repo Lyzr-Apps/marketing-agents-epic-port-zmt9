@@ -1,0 +1,114 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "69996600730bbd74d53e8ba8",
+  "description": "Coordinates SEO research and content writing sub-agents, routes the campaign brief to each specialist, and aggregates final SEO-optimized content with keyword analysis into a unified output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_title": "string",
+    "seo_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "string",
+          "volume": "string",
+          "difficulty": "string"
+        }
+      ],
+      "secondary_keywords": [
+        "string"
+      ],
+      "content_score": "string",
+      "title_tag": "string",
+      "meta_description": "string",
+      "heading_structure": [
+        {
+          "tag": "string",
+          "text": "string"
+        }
+      ]
+    },
+    "generated_content": {
+      "content_type": "string",
+      "title": "string",
+      "body": "string",
+      "social_posts": [
+        {
+          "platform": "string",
+          "text": "string",
+          "hashtags": "string"
+        }
+      ],
+      "email_variants": [
+        {
+          "subject_line": "string",
+          "preview_text": "string",
+          "body": "string"
+        }
+      ]
+    },
+    "meta_info": {
+      "word_count": "string",
+      "readability_score": "string",
+      "tone": "string",
+      "keywords_used": [
+        "string"
+      ]
+    },
+    "campaign_summary": "string",
+    "optimization_notes": "string"
+  },
+  "example_response": {
+    "campaign_title": "sample string",
+    "seo_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "sample string",
+          "volume": "sample string",
+          "difficulty": "sample string"
+        }
+      ],
+      "secondary_keywords": [
+        "sample string"
+      ],
+      "content_score": "sample string",
+      "title_tag": "sample string",
+      "meta_description": "sample string",
+      "heading_structure": [
+        {
+          "tag": "sample string",
+          "text": "sample string"
+        }
+      ]
+    },
+    "generated_content": {
+      "content_type": "sample string",
+      "title": "sample string",
+      "body": "sample string",
+      "social_posts": [
+        {
+          "platform": "sample string",
+          "text": "sample string",
+          "hashtags": "sample string"
+        }
+      ],
+      "email_variants": [
+        {
+          "subject_line": "sample string",
+          "preview_text": "sample string",
+          "body": "sample string"
+        }
+      ]
+    },
+    "meta_info": {
+      "word_count": "sample string",
+      "readability_score": "sample string",
+      "tone": "sample string",
+      "keywords_used": [
+        "sample string"
+      ]
+    },
+    "campaign_summary": "sample string",
+    "optimization_notes": "sample string"
+  }
+}

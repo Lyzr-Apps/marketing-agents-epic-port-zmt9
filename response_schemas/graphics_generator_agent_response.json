@@ -1,0 +1,44 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "699966131b86f70befdb2481",
+  "description": "Creates visual marketing assets including infographics, social media graphics, and ad creatives based on the content theme, key messaging, and specified dimensions/formats",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "graphics": [
+      {
+        "type": "string",
+        "description": "string",
+        "dimensions": "string",
+        "visual_elements": "string",
+        "suggested_use": "string"
+      }
+    ],
+    "design_notes": "string",
+    "brand_alignment": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "graphics": [
+      {
+        "type": "sample string",
+        "description": "sample string",
+        "dimensions": "sample string",
+        "visual_elements": "sample string",
+        "suggested_use": "sample string"
+      }
+    ],
+    "design_notes": "sample string",
+    "brand_alignment": "sample string",
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

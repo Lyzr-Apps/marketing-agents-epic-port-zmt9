@@ -1,0 +1,86 @@
+{
+  "agent_name": "SEO Research Agent",
+  "agent_id": "699965d072a2e3b0eaab985b",
+  "description": "Analyzes target keywords, search volume, competition, SERP features, and provides on-page SEO recommendations including title tags, meta descriptions, heading structure, and keyword density targets",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "primary_keywords": [
+      {
+        "keyword": "string",
+        "volume": "string",
+        "difficulty": "string",
+        "intent": "string"
+      }
+    ],
+    "secondary_keywords": [
+      {
+        "keyword": "string",
+        "volume": "string",
+        "relevance": "string"
+      }
+    ],
+    "long_tail_keywords": ["string"],
+    "serp_features": ["string"],
+    "seo_recommendations": {
+      "title_tag": "string",
+      "meta_description": "string",
+      "heading_structure": [
+        {
+          "tag": "string",
+          "text": "string"
+        }
+      ],
+      "keyword_density_targets": [
+        {
+          "keyword": "string",
+          "target_percentage": "string"
+        }
+      ],
+      "internal_linking_suggestions": ["string"]
+    },
+    "content_score": "string",
+    "competition_analysis": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "primary_keywords": [
+      {
+        "keyword": "sample string",
+        "volume": "sample string",
+        "difficulty": "sample string",
+        "intent": "sample string"
+      }
+    ],
+    "secondary_keywords": [
+      {
+        "keyword": "sample string",
+        "volume": "sample string",
+        "relevance": "sample string"
+      }
+    ],
+    "long_tail_keywords": ["sample string"],
+    "serp_features": ["sample string"],
+    "seo_recommendations": {
+      "title_tag": "sample string",
+      "meta_description": "sample string",
+      "heading_structure": [
+        {
+          "tag": "sample string",
+          "text": "sample string"
+        }
+      ],
+      "keyword_density_targets": [
+        {
+          "keyword": "sample string",
+          "target_percentage": "sample string"
+        }
+      ],
+      "internal_linking_suggestions": ["sample string"]
+    },
+    "content_score": "sample string",
+    "competition_analysis": "sample string",
+    "summary": "sample string"
+  }
+}
